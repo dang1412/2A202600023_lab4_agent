@@ -128,3 +128,50 @@ Tổng chi phí ước tính: 1.500.000 VNĐ
 Gợi ý thêm: Bạn còn lại 3.500.000 VNĐ trong ngân sách, có thể sử dụng cho các hoạt động vui chơi, ăn uống hoặc thuê xe khám phá Phú Quốc. Chúc bạn có một chuyến đi thật tuyệt!
 
 Bạn: Tôi ở Hà Nội, muốn đi Phú Quốc 2 đêm, budget 5 triệu, muốn ở khách sạn Vinpearl. Tư vấn giúp!
+
+TravelBuddy đang suy nghĩ...
+Gọi tool: search_flights ({'origin': 'Hà Nội', 'destination': 'Phú Quốc'})
+Gọi tool: search_hotels ({'city': 'Phú Quốc', 'max_price_per_night': 2500000})
+Trả lời trực tiếp
+
+TravelBuddy: Chuyến bay và khách sạn bạn có thể tham khảo như sau:
+
+**Chuyến bay:**
+1. **Vietnam Airlines**
+   - Giờ bay: 07:00 → 09:15
+   - Hạng ghế: economy
+   - Giá vé: 2.100.000 VNĐ
+2. **VietJet Air**
+   - Giờ bay: 10:00 → 12:15
+   - Hạng ghế: economy
+   - Giá vé: 1.350.000 VNĐ
+3. **VietJet Air**
+   - Giờ bay: 16:00 → 18:15
+   - Hạng ghế: economy
+   - Giá vé: 1.100.000 VNĐ
+
+**Khách sạn:** Mình chưa tìm thấy khách sạn Vinpearl trong danh sách giá giới hạn của bạn, nhưng bạn có thể tham khảo một số khách sạn sau:
+1. **9Station Hostel ⭐⭐**
+   - Khu vực: Dương Đông
+   - Giá: 200.000 VNĐ/đêm
+   - Rating: 4.5/5.0
+2. **Sol by Meliá ⭐⭐⭐⭐**
+   - Khu vực: Bãi Trường
+   - Giá: 1.500.000 VNĐ/đêm
+   - Rating: 4.2/5.0
+3. **Lahana Resort ⭐⭐⭐**
+   - Khu vực: Dương Đông
+   - Giá: 800.000 VNĐ/đêm
+   - Rating: 4.0/5.0
+
+**Tổng chi phí ước tính:**
+Nếu bạn chọn chuyến bay VietJet Air lúc 10:00 (giá 1.350.000 VNĐ) và khách sạn Sol by Meliá (giá 1.500.000 VNĐ/đêm cho 2 đêm = 3.000.000 VNĐ), tổng chi phí sẽ là:
+- Vé máy bay: 1.350.000 VNĐ
+- Khách sạn: 3.000.000 VNĐ
+**Tổng: 4.350.000 VNĐ**
+
+Bạn còn dư 650.000 VNĐ trong ngân sách của mình.
+
+**Gợi ý thêm:** Bạn có thể dùng số tiền dư này để trải nghiệm thêm các hoạt động vui chơi, ăn uống hoặc tham quan tại Phú Quốc nhé! Nếu bạn muốn tôi tìm Vinpearl, có thể xem xét ngân sách cao hơn một chút, vì Vinpearl có mức giá thường cao hơn.
+
+Bạn: quit
